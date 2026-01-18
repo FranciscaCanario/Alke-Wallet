@@ -1,0 +1,95 @@
+body{
+    background-color: #0f172a; /* fondo oscuro elegante */
+    color: #e5e7eb;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    
+
+}
+
+
+
+header{
+    height:60px;
+    background-color: #020617;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(235, 231, 231);
+
+}
+
+nav{
+    background-color:#28a745;
+      
+}
+
+
+main{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    color: rgb(158, 156, 156);
+    margin: 10px;
+}
+
+.text-titulo {
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.img-logoApp{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+
+.div-centro{
+    background-color:#020617;
+    width: 100%;
+    max-width: 420px;
+    margin: 20px;
+    padding: 32px 28px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.div-saldo{
+    background-color:#030514;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.div-ingreso{
+    padding: 8px 0px;
+
+}
+.form-control {
+    background-color: #020617;
+    border: 1px solid #1e293b;
+    
+}
+
+
+.text-footer{
+    font-size: 10px;
+}

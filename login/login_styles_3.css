@@ -1,0 +1,81 @@
+body{
+    background-color: #0f172a; /* fondo oscuro elegante */
+    color: #e5e7eb;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+
+
+header{
+    height:60px;
+    background-color: #020617;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(235, 231, 231);
+
+}
+
+
+main{
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+img{
+    width: 90px;
+    height: 90px;
+  
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    color: rgb(158, 156, 156);
+    
+}
+
+.text-titulo {
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.div-centro{
+    background-color:#020617;
+    width: 100%;
+    max-width: 420px;
+    margin: 2px;
+    padding: 32px 28px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.img-centro{
+    display: flex;
+    justify-content: center;
+}
+
+.div-ingreso{
+    padding: 8px 0px;
+
+}
+
+.form-control {
+    background-color: #020617;
+    border: 1px solid #1e293b;
+}
+
+.text-footer{
+    font-size: 10px;
+}
